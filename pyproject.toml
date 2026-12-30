@@ -1,0 +1,23 @@
+[project]
+name = "paris-flood-etl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "rrikia", email = "nguyenhango2006@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "pytest>=9.2.0",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+paris-flood-etl = "paris_flood_etl:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"

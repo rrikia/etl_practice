@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Secrets
+.env
+
+# Generated data
+mock_output/
+kaggle/
+
+# Tutorial copy
+reference/
